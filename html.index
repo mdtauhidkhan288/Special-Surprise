@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>A Special Website For You ❤️</title>
+
+    <style>
+        body {
+            background-color: #fff0f5;
+            font-family: Arial;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ff69b4;
+            color: white;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #ffb6c1;
+            padding: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #8b004f;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 30px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 15px;
+        }
+
+        h2 {
+            color: #e75480;
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+            border-radius: 15px;
+            object-fit: cover;
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            width: 80%;
+        }
+
+        td, th {
+            border: 1px solid pink;
+            padding: 12px;
+        }
+
+        th {
+            background-color: pink;
+        }
+
+        footer {
+            background-color: #ff69b4;
+            color: white;
+            padding: 20px;
+        }
+
+        input, textarea {
+            padding: 10px;
+            margin: 8px;
+            border: 1px solid pink;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: #ff69b4;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>❤️ A Special Website For You ❤️</h1>
+    <p>Made with lots of love!</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About You</a>
+    <a href="#memories">Memories</a>
+    <a href="#message">Message</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to My Little World!</h2>
+
+    <p>
+        Ei website-ta tomar jonno.
+        Because you are someone special! ❤️
+    </p>
+
+    <img src="photo.jpg" alt="Special Memory">
+</section>
+
+<section id="about">
+    <h2>Why You Are Special 🌸</h2>
+
+    <ul style="display: inline-block; text-align: left;">
+        <li>Your beautiful smile</li>
+        <li>Your kindness</li>
+        <li>Your lovely personality</li>
+        <li>The happiness you bring</li>
+        <li>Your beautiful heart</li>
+    </ul>
+</section>
+
+<section id="memories">
+    <h2>Our Little Memories 💗</h2>
+
+    <table>
+        <tr>
+            <th>Memory</th>
+            <th>Why Special</th>
+        </tr>
+
+        <tr>
+            <td>First Conversation</td>
+            <td>A beautiful beginning</td>
+        </tr>
+
+        <tr>
+            <td>First Smile</td>
+            <td>Unforgettable moment</td>
+        </tr>
+
+        <tr>
+            <td>Our Talks</td>
+            <td>My favourite moments</td>
+        </tr>
+    </table>
+</section>
+
+<section id="message">
+    <h2>A Little Message For You 💌</h2>
+
+    <p>
+        You make ordinary days feel special.
+        Never stop smiling.
+        You deserve all the happiness in the world!
+    </p>
+
+    <h2>Forever Stay Happy ❤️</h2>
+</section>
+
+<section>
+    <h2>Leave A Little Message 🌷</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <br>
+
+        <textarea rows="4" cols="25"
+        placeholder="Write something..."></textarea>
+        <br>
+
+        <button type="button">Submit</button>
+    </form>
+
+    <p><small>Demo form for my HTML project.</small></p>
+</section>
+
+<footer>
+    <p>Made with ❤️ by Someone Special</p>
+    <p>© 2026 | A Little Love Website</p>
+</footer>
+
+</body>
+</html>
